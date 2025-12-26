@@ -1,0 +1,2 @@
+* text=auto eol=lf
+*.{html,css,js,ts,tsx,json} text eol=lf
